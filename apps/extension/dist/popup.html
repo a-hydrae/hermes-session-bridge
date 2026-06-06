@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hermes Session Bridge</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Hermes Session Bridge</h1>
+
+      <label>
+        Bridge API
+        <input id="bridge-api-url" type="url" />
+      </label>
+
+      <section class="danger">
+        <strong>Dangerous profile: Session Cookie</strong>
+        <p>
+          Share cookies only with a Bridge API you control. The receiver may act as you on
+          this site until expiry or revocation.
+        </p>
+      </section>
+
+      <dl>
+        <dt>Current origin</dt>
+        <dd id="current-context">Loading...</dd>
+      </dl>
+
+      <label class="checkbox">
+        <input id="ttl-enabled" type="checkbox" />
+        Enable TTL
+      </label>
+
+      <label>
+        TTL minutes
+        <input id="ttl-minutes" type="number" min="60" max="120" />
+      </label>
+
+      <label class="checkbox">
+        <input id="include-subdomains" type="checkbox" />
+        Include subdomains
+      </label>
+
+      <section class="share-control" aria-labelledby="share-title">
+        <div>
+          <h2 id="share-title">Session sharing</h2>
+          <span id="share-badge" class="badge">Off</span>
+          <p id="share-state">Loading...</p>
+        </div>
+        <label class="switch" title="Share or revoke the current origin session">
+          <input id="session-sharing-toggle" type="checkbox" />
+          <span></span>
+        </label>
+      </section>
+
+      <section>
+        <div class="row">
+          <h2>Shared sessions</h2>
+          <button id="refresh-sessions" type="button">Refresh</button>
+        </div>
+        <ul id="session-list"></ul>
+      </section>
+      <section class="output">
+        <h2>Output</h2>
+        <p id="status" role="status"></p>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

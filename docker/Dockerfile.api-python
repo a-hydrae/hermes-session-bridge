@@ -1,0 +1,11 @@
+FROM mcr.microsoft.com/playwright/python:v1.49.1-noble
+
+WORKDIR /app
+
+COPY apps/bridge_api_python/requirements.txt apps/bridge_api_python/requirements.txt
+RUN pip install --no-cache-dir -r apps/bridge_api_python/requirements.txt
+
+COPY apps/bridge_api_python apps/bridge_api_python
+
+EXPOSE 8080
+CMD ["python", "-m", "uvicorn", "apps.bridge_api_python.app:create_default_app", "--factory", "--host", "0.0.0.0", "--port", "8080"]

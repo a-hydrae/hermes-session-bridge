@@ -1,0 +1,34 @@
+name: hermes-session-bridge
+version: 0.1.0-alpha
+description: "Unofficial community plugin to control user-approved browser sessions through the self-hosted Hermes Session Bridge API."
+author: Open Agent Foundry
+requires_env:
+  - name: HERMES_SESSION_BRIDGE_API_URL
+    description: "Bridge API base URL, for example http://127.0.0.1:8080."
+    secret: false
+  - name: HERMES_SESSION_BRIDGE_API_TOKEN
+    description: "Bearer token used by Hermes to call Bridge API automation endpoints."
+    secret: true
+  - name: HERMES_SESSION_BRIDGE_ADMIN_TOKEN
+    description: "Bearer token used by Hermes to approve/deny pairing requests and manage the admin queue."
+    secret: true
+provides_tools:
+  - browser_bridge_status
+  - browser_bridge_setup_generate_tokens
+  - browser_bridge_setup_wizard
+  - browser_bridge_admin_token_rotate
+  - browser_bridge_pairing_list
+  - browser_bridge_pairing_approve
+  - browser_bridge_pairing_deny
+  - browser_bridge_pairing_remove
+  - browser_bridge_session_list
+  - browser_bridge_session_open
+  - browser_bridge_navigate
+  - browser_bridge_get_page
+  - browser_bridge_click
+  - browser_bridge_type
+  - browser_bridge_press
+  - browser_bridge_select
+  - browser_bridge_screenshot
+  - browser_bridge_session_revoke
+  - browser_bridge_session_remove

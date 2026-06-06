@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">Extension settings state</title>
+  <desc id="desc">Hermes Session Bridge extension popup showing Bridge API URL, warning, origin, TTL and subdomain settings.</desc>
+  <rect width="760" height="520" fill="#eef2f7"/>
+  <rect x="220" y="34" width="320" height="452" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="244" y="72" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">Hermes Session Bridge</text>
+  <text x="244" y="112" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Bridge API</text>
+  <rect x="244" y="122" width="272" height="38" rx="7" fill="#fff" stroke="#cbd5e1"/>
+  <text x="256" y="146" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="13">http://127.0.0.1:8080</text>
+  <rect x="244" y="176" width="272" height="76" rx="7" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="258" y="203" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Dangerous use profile</text>
+  <text x="258" y="226" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="12">Share only with a Bridge API</text>
+  <text x="258" y="243" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="12">that you control.</text>
+  <text x="244" y="284" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Current origin</text>
+  <text x="244" y="304" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="13">https://github.com</text>
+  <rect x="244" y="334" width="14" height="14" rx="3" fill="#fff" stroke="#94a3b8"/>
+  <text x="268" y="346" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="13">Enable TTL</text>
+  <text x="244" y="378" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">TTL minutes</text>
+  <rect x="244" y="388" width="272" height="38" rx="7" fill="#fff" stroke="#cbd5e1"/>
+  <text x="256" y="412" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="13">60</text>
+  <rect x="244" y="448" width="14" height="14" rx="3" fill="#fff" stroke="#94a3b8"/>
+  <text x="268" y="460" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="13">Include subdomains</text>
+</svg>

@@ -1,0 +1,24 @@
+services:
+  bridge-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api-python
+    environment:
+      BRIDGE_HOST: 0.0.0.0
+      BRIDGE_PORT: 8080
+      BRIDGE_DEFAULT_TTL_MINUTES: ""
+      BRIDGE_MAX_TTL_MINUTES: 120
+      BRIDGE_API_TOKEN: ${BRIDGE_API_TOKEN:?Set BRIDGE_API_TOKEN to a generated secret}
+      BRIDGE_ADMIN_TOKEN: ${BRIDGE_ADMIN_TOKEN:?Set BRIDGE_ADMIN_TOKEN to a generated secret}
+      BRIDGE_SESSION_DATABASE_PATH: /data/session-bridge.sqlite
+      BRIDGE_ENABLE_DOCS: ${BRIDGE_ENABLE_DOCS:-false}
+      BRIDGE_CORS_ALLOWED_ORIGINS: ${BRIDGE_CORS_ALLOWED_ORIGINS:-*}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - bridge-api-data:/data
+    ports:
+      - "8080:8080"
+
+volumes:
+  bridge-api-data:

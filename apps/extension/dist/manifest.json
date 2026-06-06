@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Hermes Session Bridge",
+  "version": "0.1.0",
+  "version_name": "v0.1.0-alpha",
+  "description": "Share a scoped browser session with your self-hosted Hermes Bridge API.",
+  "permissions": ["activeTab", "cookies", "scripting", "storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "action": {
+    "default_title": "Hermes Session Bridge",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png",
+      "48": "assets/icon-48.png",
+      "128": "assets/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">Extension pairing state</title>
+  <desc id="desc">Hermes Session Bridge extension popup waiting for Hermes pairing approval.</desc>
+  <rect width="760" height="520" fill="#eef2f7"/>
+  <rect x="220" y="34" width="320" height="452" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="244" y="72" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">Hermes Session Bridge</text>
+  <rect x="244" y="100" width="272" height="76" rx="7" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="258" y="128" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Dangerous use profile</text>
+  <text x="258" y="151" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="12">Bridge API approval required.</text>
+  <rect x="244" y="202" width="272" height="92" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="260" y="232" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Session sharing</text>
+  <rect x="260" y="248" width="72" height="25" rx="13" fill="#facc15"/>
+  <text x="276" y="265" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800">Pending</text>
+  <rect x="446" y="232" width="54" height="30" rx="16" fill="#b91c1c" stroke="#991b1b"/>
+  <circle cx="485" cy="247" r="11" fill="#fff"/>
+  <text x="260" y="286" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="12">Waiting for Hermes approval.</text>
+  <rect x="244" y="320" width="272" height="94" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="260" y="350" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Output</text>
+  <text x="260" y="378" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="13">Waiting for Hermes approval.</text>
+  <text x="260" y="400" fill="#111827" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">Pairing code: 345182</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "@hermes-session-bridge/extension",
+  "version": "0.1.0-alpha",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && cp manifest.json dist/ && cp src/popup.html src/popup.css dist/ && cp -R assets dist/",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hermes-session-bridge/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "typescript": "^5.7.2"
+  }
+}

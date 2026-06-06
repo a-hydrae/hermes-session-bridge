@@ -1,0 +1,1 @@
+-r apps/bridge_api_python/requirements.txt

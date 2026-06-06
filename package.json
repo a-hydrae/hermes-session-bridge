@@ -1,0 +1,33 @@
+{
+  "name": "hermes-session-bridge",
+  "version": "0.1.0-alpha",
+  "private": true,
+  "description": "Unofficial Hermes Agent plugin and browser extension to let your self-hosted AI agent use user-approved browser sessions.",
+  "keywords": [
+    "hermes-agent",
+    "hermes-plugin",
+    "ai-agent",
+    "browser-extension",
+    "browser-automation",
+    "self-hosted",
+    "chromium-extension",
+    "playwright",
+    "session-sharing",
+    "user-approved",
+    "agent-tools",
+    "local-first",
+    "privacy",
+    "docker",
+    "python"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "build": "corepack pnpm --filter @hermes-session-bridge/extension build",
+    "check": "corepack pnpm --filter @hermes-session-bridge/shared build && corepack pnpm --filter @hermes-session-bridge/extension check",
+    "test": "python3 -m unittest apps.bridge_api_python.test_api_lifecycle"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

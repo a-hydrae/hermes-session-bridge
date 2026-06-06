@@ -1,0 +1,12 @@
+.git/
+.graphify_*.json
+graphify-out/
+
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+.env
+*.log
+*.tmp
