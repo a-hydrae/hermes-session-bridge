@@ -154,10 +154,10 @@ The session is open. Current page:
 - visible text and page elements are available.
 
 User
-Navigate within GitHub to the repositories page.
+List my repositories.
 
 Hermes
-Navigation completed within the approved origin scope.
+...[list]...
 
 User
 Revoke the session.
