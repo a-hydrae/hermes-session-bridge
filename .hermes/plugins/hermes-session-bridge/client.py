@@ -26,27 +26,27 @@ def load_config(args: dict | None = None) -> dict[str, Any]:
     env_file = load_hermes_env_file()
     env_candidates = hermes_env_candidates()
     api_url, api_url_source = first_config_value(
-        ("argument", args.get("bridge_api_url")),
         ("environment", os.getenv("HERMES_SESSION_BRIDGE_API_URL")),
         ("environment", os.getenv("BRIDGE_API_URL")),
         ("hermes_env_file", env_file.get("HERMES_SESSION_BRIDGE_API_URL")),
         ("hermes_env_file", env_file.get("BRIDGE_API_URL")),
+        ("argument", args.get("bridge_api_url")),
         ("default", DEFAULT_API_URL),
     )
     token, token_source = first_config_value(
-        ("argument", args.get("bridge_api_token")),
         ("environment", os.getenv("HERMES_SESSION_BRIDGE_API_TOKEN")),
         ("environment", os.getenv("BRIDGE_API_TOKEN")),
         ("hermes_env_file", env_file.get("HERMES_SESSION_BRIDGE_API_TOKEN")),
         ("hermes_env_file", env_file.get("BRIDGE_API_TOKEN")),
+        ("argument", args.get("bridge_api_token")),
         ("missing", ""),
     )
     admin_token, admin_token_source = first_config_value(
-        ("argument", args.get("bridge_admin_token")),
         ("environment", os.getenv("HERMES_SESSION_BRIDGE_ADMIN_TOKEN")),
         ("environment", os.getenv("BRIDGE_ADMIN_TOKEN")),
         ("hermes_env_file", env_file.get("HERMES_SESSION_BRIDGE_ADMIN_TOKEN")),
         ("hermes_env_file", env_file.get("BRIDGE_ADMIN_TOKEN")),
+        ("argument", args.get("bridge_admin_token")),
         ("missing", ""),
     )
     timeout_seconds = args.get("timeout_seconds") or os.getenv("HERMES_SESSION_BRIDGE_TIMEOUT_SECONDS") or 30
